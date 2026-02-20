@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | Arjuna Diego</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    header {
+      background: #1e90ff;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header span {
+      color: #ffd700;
+    }
+
+    #toggleDark {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      background: #fff;
+      color: #333;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #1e90ff;
+    }
+
+    #skills ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+      list-style: none;
+    }
+
+    #skills li {
+      background: white;
+      padding: 10px;
+      text-align: center;
+      border-radius: 5px;
+    }
+
+    .project {
+      background: white;
+      padding: 20px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    /* ===== DARK MODE ===== */
+    body.dark {
+      background: #121212;
+      color: #eaeaea;
+    }
+
+    body.dark header {
+      background: #1f1f1f;
+    }
+
+    body.dark h2 {
+      color: #00bfff;
+    }
+
+    body.dark .project,
+    body.dark #skills li {
+      background: #1e1e1e;
+      color: #eaeaea;
+    }
+
+    body.dark footer {
+      background: #000;
+    }
+
+    body.dark #toggleDark {
+      background: #333;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Halo, Saya <span>Arjuna Diego</span></h1>
+  <p>Web Developer | Designer | Student</p>
+  <button id="toggleDark">🌙 Dark Mode</button>
+</header>
+
+<section id="about">
+  <h2>Tentang Saya</h2>
+  <p>
+    Saya adalah seseorang yang tertarik di bidang teknologi, khususnya pengembangan website.
+    Saya senang belajar hal baru dan membuat project kreatif.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skill</h2>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+    <li>PHP</li>
+    <li>MySQL</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Project</h2>
+
+  <div class="project">
+    <h3>Website Login & Register</h3>
+    <p>Website profil sekolah menggunakan HTML, CSS, dan PHP.</p>
+  </div>
+
+  <div class="project">
+    <h3>Virtual School Tour</h3>
+    <p>Kunjungan sekolah secara virtual menggunakan teknologi 3D.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Kontak</h2>
+  <p>Email: junago@email.com</p>
+  <p>Instagram: @_esdewe</p>
+</section>
+
+<footer>
+  <p>© 2026 Arjuna Diego</p>
+</footer>
+
+<script>
+  const toggle = document.getElementById("toggleDark");
+
+  toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+    toggle.textContent = document.body.classList.contains("dark")
+      ? "☀️ Light Mode"
+      : "🌙 Dark Mode";
+  });
+</script>
+
+</body>
+</html>
